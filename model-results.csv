@@ -1,0 +1,81 @@
+﻿Model,Setting,Selection,Published index,Area,Component,Raw result,Unit,Normalized (0-100),Weight (%),Points,Weight without science (%),Points without science,Index version,Checked,Artificial Analysis source
+Kimi K3.1 Pro,Single setting,open,47,Knowledge work,AA-Briefcase v1.1,1664,Elo,58.200000,15,8.730000,20.000000,11.640000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Kimi K3.1 Pro,Single setting,open,47,Knowledge work,AutomationBench-AA,73.3,%,73.300000,5,3.665000,6.666667,4.886667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Kimi K3.1 Pro,Single setting,open,47,Knowledge work,GDP.pdf,31.4,%,31.400000,5,1.570000,6.666667,2.093333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Kimi K3.1 Pro,Single setting,open,47,Coding,FrontierCode-AA 2.0,25.5,%,25.500000,15,3.825000,20.000000,5.100000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Kimi K3.1 Pro,Single setting,open,47,Coding,Terminal-Bench 4.1,68.2,%,68.200000,10,6.820000,13.333333,9.093333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Kimi K3.1 Pro,Single setting,open,47,Science,Terminal-Bench-Science 0.1,34.3,%,34.300000,15,5.145000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Kimi K3.1 Pro,Single setting,open,47,Science,CritPt v2 (hard subset),49.5,%,49.500000,10,4.950000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Kimi K3.1 Pro,Single setting,open,47,General,AA-Omniscience v1.1 · accuracy,48.93,%,48.930000,10,4.893000,13.333333,6.524000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Kimi K3.1 Pro,Single setting,open,47,General,AA-Omniscience v1.1 · non-hallucination,62.66,%,62.660000,5,3.133000,6.666667,4.177333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+Kimi K3.1 Pro,Single setting,open,47,General,HLE-Diamond,37.3,%,37.300000,10,3.730000,13.333333,4.973333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/kimi-k3-1-pro
+DeepSeek V4.1 Flash 1214,Max,open,41,Knowledge work,AA-Briefcase v1.1,1636,Elo,56.800000,15,8.520000,20.000000,11.360000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+DeepSeek V4.1 Flash 1214,Max,open,41,Knowledge work,AutomationBench-AA,73.4,%,73.400000,5,3.670000,6.666667,4.893333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+DeepSeek V4.1 Flash 1214,Max,open,41,Knowledge work,GDP.pdf,22.8,%,22.800000,5,1.140000,6.666667,1.520000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+DeepSeek V4.1 Flash 1214,Max,open,41,Coding,FrontierCode-AA 2.0,28.4,%,28.400000,15,4.260000,20.000000,5.680000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+DeepSeek V4.1 Flash 1214,Max,open,41,Coding,Terminal-Bench 4.1,53,%,53.000000,10,5.300000,13.333333,7.066667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+DeepSeek V4.1 Flash 1214,Max,open,41,Science,Terminal-Bench-Science 0.1,30.5,%,30.500000,15,4.575000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+DeepSeek V4.1 Flash 1214,Max,open,41,Science,CritPt v2 (hard subset),42,%,42.000000,10,4.200000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+DeepSeek V4.1 Flash 1214,Max,open,41,General,AA-Omniscience v1.1 · accuracy,38.77,%,38.770000,10,3.877000,13.333333,5.169333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+DeepSeek V4.1 Flash 1214,Max,open,41,General,AA-Omniscience v1.1 · non-hallucination,35.82,%,35.820000,5,1.791000,6.666667,2.388000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+DeepSeek V4.1 Flash 1214,Max,open,41,General,HLE-Diamond,33.1,%,33.100000,10,3.310000,13.333333,4.413333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/deepseek-v4-1-flash
+Tencent Hy4,Single setting,open,35,Knowledge work,AA-Briefcase v1.1,1443,Elo,47.150000,15,7.072500,20.000000,9.430000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Tencent Hy4,Single setting,open,35,Knowledge work,AutomationBench-AA,65.6,%,65.600000,5,3.280000,6.666667,4.373333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Tencent Hy4,Single setting,open,35,Knowledge work,GDP.pdf,21.6,%,21.600000,5,1.080000,6.666667,1.440000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Tencent Hy4,Single setting,open,35,Coding,FrontierCode-AA 2.0,31.2,%,31.200000,15,4.680000,20.000000,6.240000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Tencent Hy4,Single setting,open,35,Coding,Terminal-Bench 4.1,37.9,%,37.900000,10,3.790000,13.333333,5.053333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Tencent Hy4,Single setting,open,35,Science,Terminal-Bench-Science 0.1,12.9,%,12.900000,15,1.935000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Tencent Hy4,Single setting,open,35,Science,CritPt v2 (hard subset),39,%,39.000000,10,3.900000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Tencent Hy4,Single setting,open,35,General,AA-Omniscience v1.1 · accuracy,49.97,%,49.970000,10,4.997000,13.333333,6.662667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Tencent Hy4,Single setting,open,35,General,AA-Omniscience v1.1 · non-hallucination,10.93,%,10.930000,5,0.546500,6.666667,0.728667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Tencent Hy4,Single setting,open,35,General,HLE-Diamond,32.7,%,32.700000,10,3.270000,13.333333,4.360000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/tencent-hy4
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,Knowledge work,AA-Briefcase v1.1,1776,Elo,63.800000,15,9.570000,20.000000,12.760000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,Knowledge work,AutomationBench-AA,76.4,%,76.400000,5,3.820000,6.666667,5.093333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,Knowledge work,GDP.pdf,24.2,%,24.200000,5,1.210000,6.666667,1.613333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,Coding,FrontierCode-AA 2.0,48.8,%,48.800000,15,7.320000,20.000000,9.760000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,Coding,Terminal-Bench 4.1,61.6,%,61.600000,10,6.160000,13.333333,8.213333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,Science,Terminal-Bench-Science 0.1,73.3,%,73.300000,15,10.995000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,Science,CritPt v2 (hard subset),76.5,%,76.500000,10,7.650000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,General,AA-Omniscience v1.1 · accuracy,79.13,%,79.130000,10,7.913000,13.333333,10.550667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,General,AA-Omniscience v1.1 · non-hallucination,40.73,%,40.730000,5,2.036500,6.666667,2.715333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+Claude Fable 5.2,"Max, Default Fallback",proprietary,65,General,HLE-Diamond,80.2,%,80.200000,10,8.020000,13.333333,10.693333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/claude-fable-5-2
+GPT-6.3 Astra,Persistent,proprietary,63,Knowledge work,AA-Briefcase v1.1,1736,Elo,61.800000,15,9.270000,20.000000,12.360000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+GPT-6.3 Astra,Persistent,proprietary,63,Knowledge work,AutomationBench-AA,74.8,%,74.800000,5,3.740000,6.666667,4.986667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+GPT-6.3 Astra,Persistent,proprietary,63,Knowledge work,GDP.pdf,32,%,32.000000,5,1.600000,6.666667,2.133333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+GPT-6.3 Astra,Persistent,proprietary,63,Coding,FrontierCode-AA 2.0,48.1,%,48.100000,15,7.215000,20.000000,9.620000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+GPT-6.3 Astra,Persistent,proprietary,63,Coding,Terminal-Bench 4.1,63.6,%,63.600000,10,6.360000,13.333333,8.480000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+GPT-6.3 Astra,Persistent,proprietary,63,Science,Terminal-Bench-Science 0.1,79,%,79.000000,15,11.850000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+GPT-6.3 Astra,Persistent,proprietary,63,Science,CritPt v2 (hard subset),71.5,%,71.500000,10,7.150000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+GPT-6.3 Astra,Persistent,proprietary,63,General,AA-Omniscience v1.1 · accuracy,66.23,%,66.230000,10,6.623000,13.333333,8.830667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+GPT-6.3 Astra,Persistent,proprietary,63,General,AA-Omniscience v1.1 · non-hallucination,33.66,%,33.660000,5,1.683000,6.666667,2.244000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+GPT-6.3 Astra,Persistent,proprietary,63,General,HLE-Diamond,74.6,%,74.600000,10,7.460000,13.333333,9.946667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gpt-6-3-astra
+Gemini 4 Neon,Xhigh,proprietary,62,Knowledge work,AA-Briefcase v1.1,1691,Elo,59.550000,15,8.932500,20.000000,11.910000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Gemini 4 Neon,Xhigh,proprietary,62,Knowledge work,AutomationBench-AA,79.3,%,79.300000,5,3.965000,6.666667,5.286667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Gemini 4 Neon,Xhigh,proprietary,62,Knowledge work,GDP.pdf,28,%,28.000000,5,1.400000,6.666667,1.866667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Gemini 4 Neon,Xhigh,proprietary,62,Coding,FrontierCode-AA 2.0,44.4,%,44.400000,15,6.660000,20.000000,8.880000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Gemini 4 Neon,Xhigh,proprietary,62,Coding,Terminal-Bench 4.1,65.2,%,65.200000,10,6.520000,13.333333,8.693333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Gemini 4 Neon,Xhigh,proprietary,62,Science,Terminal-Bench-Science 0.1,70,%,70.000000,15,10.500000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Gemini 4 Neon,Xhigh,proprietary,62,Science,CritPt v2 (hard subset),60.5,%,60.500000,10,6.050000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Gemini 4 Neon,Xhigh,proprietary,62,General,AA-Omniscience v1.1 · accuracy,60.47,%,60.470000,10,6.047000,13.333333,8.062667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Gemini 4 Neon,Xhigh,proprietary,62,General,AA-Omniscience v1.1 · non-hallucination,85.58,%,85.580000,5,4.279000,6.666667,5.705333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Gemini 4 Neon,Xhigh,proprietary,62,General,HLE-Diamond,71.3,%,71.300000,10,7.130000,13.333333,9.506667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/gemini-4-neon
+Ling 3.2 Flash,Single setting,reference,33,Knowledge work,AA-Briefcase v1.1,1533,Elo,51.650000,15,7.747500,20.000000,10.330000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Ling 3.2 Flash,Single setting,reference,33,Knowledge work,AutomationBench-AA,64.4,%,64.400000,5,3.220000,6.666667,4.293333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Ling 3.2 Flash,Single setting,reference,33,Knowledge work,GDP.pdf,24.8,%,24.800000,5,1.240000,6.666667,1.653333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Ling 3.2 Flash,Single setting,reference,33,Coding,FrontierCode-AA 2.0,17.4,%,17.400000,15,2.610000,20.000000,3.480000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Ling 3.2 Flash,Single setting,reference,33,Coding,Terminal-Bench 4.1,35.4,%,35.400000,10,3.540000,13.333333,4.720000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Ling 3.2 Flash,Single setting,reference,33,Science,Terminal-Bench-Science 0.1,19,%,19.000000,15,2.850000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Ling 3.2 Flash,Single setting,reference,33,Science,CritPt v2 (hard subset),31.5,%,31.500000,10,3.150000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Ling 3.2 Flash,Single setting,reference,33,General,AA-Omniscience v1.1 · accuracy,31.8,%,31.800000,10,3.180000,13.333333,4.240000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Ling 3.2 Flash,Single setting,reference,33,General,AA-Omniscience v1.1 · non-hallucination,65.35,%,65.350000,5,3.267500,6.666667,4.356667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Ling 3.2 Flash,Single setting,reference,33,General,HLE-Diamond,18.5,%,18.500000,10,1.850000,13.333333,2.466667,5.0.2,2026-12-17,https://artificialanalysis.ai/models/ling-3-2-flash
+Mistral 5 Flash,Max,reference,40,Knowledge work,AA-Briefcase v1.1,1675,Elo,58.750000,15,8.812500,20.000000,11.750000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash
+Mistral 5 Flash,Max,reference,40,Knowledge work,AutomationBench-AA,71.4,%,71.400000,5,3.570000,6.666667,4.760000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash
+Mistral 5 Flash,Max,reference,40,Knowledge work,GDP.pdf,27,%,27.000000,5,1.350000,6.666667,1.800000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash
+Mistral 5 Flash,Max,reference,40,Coding,FrontierCode-AA 2.0,24.9,%,24.900000,15,3.735000,20.000000,4.980000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash
+Mistral 5 Flash,Max,reference,40,Coding,Terminal-Bench 4.1,44.4,%,44.400000,10,4.440000,13.333333,5.920000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash
+Mistral 5 Flash,Max,reference,40,Science,Terminal-Bench-Science 0.1,22.9,%,22.900000,15,3.435000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash
+Mistral 5 Flash,Max,reference,40,Science,CritPt v2 (hard subset),53.5,%,53.500000,10,5.350000,0.000000,0.000000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash
+Mistral 5 Flash,Max,reference,40,General,AA-Omniscience v1.1 · accuracy,36.73,%,36.730000,10,3.673000,13.333333,4.897333,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash
+Mistral 5 Flash,Max,reference,40,General,AA-Omniscience v1.1 · non-hallucination,54.9,%,54.900000,5,2.745000,6.666667,3.660000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash
+Mistral 5 Flash,Max,reference,40,General,HLE-Diamond,32.7,%,32.700000,10,3.270000,13.333333,4.360000,5.0.2,2026-12-17,https://artificialanalysis.ai/models/mistral-5-0-flash

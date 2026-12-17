@@ -1,0 +1,1009 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Which tests separate three leading Chinese open-weight models from three proprietary peers? Explore a six-model study of the Artificial Analysis Intelligence Index.">
+<meta name="theme-color" content="#090b10">
+<title>The science gap · Index Notes</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<style>@font-face{font-family:Body;src:url(./fonts/inter-tight-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Book;src:url(./fonts/newsreader-latin-standard-italic.woff2) format("woff2");font-style:italic;font-weight:200 800;font-display:swap}
+@font-face{font-family:Code;src:url(./fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-display:swap}
+:root{
+  --paper:#090b10;--panel:#101319;--ink:#f5f5f3;--copy:#b3b9c2;--soft:#969fae;
+  --line:#282c33;--orange:#ff9b62;--ice:#cad9f0;--gutter:clamp(22px,6.2vw,120px);
+  --mono:Code,monospace;--basis:min(87.6vw,1420px);
+  font-family:Body,Arial,sans-serif;font-synthesis:none;color:var(--ink);background:var(--paper);
+  scroll-behavior:smooth;-webkit-font-smoothing:antialiased
+}
+*{box-sizing:border-box}
+body,figure,h1,h2,h3,p{margin:0}
+a,button{color:inherit}
+a{text-decoration:none}
+button,select{font:inherit;cursor:pointer;border:0}
+button{background:none;padding:0}
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid var(--orange);outline-offset:5px}
+button,a,select,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+::selection{background:#fea065;color:#151110}
+.defs{width:0;height:0;position:absolute;pointer-events:none}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+.ext{transform:rotate(-45deg)}.south{transform:rotate(90deg)}
+.sr,.skip:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.skip:focus{position:fixed;top:20px;left:20px;background:var(--paper);padding:10px;z-index:99}
+.container{width:min(calc(100% - 2*var(--gutter)),1420px);margin-inline:auto}
+.mast,.mast nav,.brand,.outside,.actions,.primary,.plain,.specimen,.figcaption,.eyebrow,.text-link,.series-key,.scene-controls,.scene-controls div,.source-links,footer,.up,.film-header,.film-info{display:flex;align-items:center}
+.mast{height:86px;border-bottom:1px solid var(--line);justify-content:space-between;position:relative;z-index:3}
+.brand{font-size:23px;letter-spacing:-.032em;font-weight:570;gap:11px}
+.brand img{transform:rotate(-18deg)}
+.mast nav{gap:clamp(22px,3.1vw,51px);position:absolute;left:50%;translate:-50% 0}
+.mast nav a,.outside,.plain,.text-link,.up,.film-info a{font-size:15px;font-weight:480;letter-spacing:.006em}
+.mast nav a,.outside{color:#c0c5ce;padding-block:12px}
+.outside{gap:5px}
+.outside .icon{width:18px}
+a,button{transition:color .2s,background-color .2s,border-color .2s}
+a:hover,.mast nav a:hover,.text-link:hover,.plain:hover,.inline:hover{color:var(--orange)}
+.cover{position:relative;overflow:clip;background:radial-gradient(ellipse 36% 54% at 66% 55%,#141b25a3,transparent 94%)}
+.hero{display:grid;grid-template-columns:43% 57%;align-items:center;position:relative;min-height:clamp(580px,calc(100svh - 172px),890px);padding-block:clamp(22px,3.1svh,64px)}
+.headline{position:relative;z-index:1;padding-bottom:4px}
+.mono,.eyebrow{font:400 12px/1.4 var(--mono);letter-spacing:.085em;text-transform:uppercase}
+.eyebrow{color:#c5cad1;gap:14px}
+.eyebrow b,.heat{color:var(--orange);font-weight:400}
+.eyebrow b:after{display:inline-block;content:"";background:var(--line);height:11px;width:1px;vertical-align:middle;margin-left:14px}
+.ray{color:var(--orange)}
+.ray:before{content:"";background:currentColor;height:1px;width:33px}
+h1,h2,h3{font-weight:480}
+h1{font-size:clamp(78px,calc(var(--basis)*.089),145px);line-height:.92;letter-spacing:-.048em;white-space:nowrap;margin:clamp(28px,2.9vw,52px) 0 30px -.045em}
+em{font-family:Book,Georgia,serif;font-weight:365;letter-spacing:-.043em;font-size:1.06em;font-optical-sizing:auto}
+h1 em{color:var(--orange);margin-left:.04em}
+p{font-size:clamp(17px,1.26vw,21px);font-weight:400;line-height:1.58;letter-spacing:.003em;color:var(--copy);text-wrap:pretty}
+p strong{font-weight:520;color:var(--ink)}p .heat{color:var(--orange)}
+.deck{font-size:clamp(18px,1.44vw,24px);max-width:23em;line-height:1.5}
+.actions{gap:clamp(22px,2.5vw,42px);margin-top:40px}
+.primary,.plain{gap:9px;white-space:nowrap}
+.primary{background:var(--ink);color:#111318;padding:0 22px 0 19px;height:54px;border-radius:40px;font-size:16px;font-weight:570}
+.primary .icon{width:18px}.primary:hover{background:var(--orange)}
+.duration{font:400 12px var(--mono);color:#555961;margin-left:5px;padding-left:13px;border-left:1px solid #0003}
+.plain{padding-block:12px}.plain .icon,.text-link .icon{transition:translate .25s}
+.plain:hover .icon,.text-link:hover .icon{translate:0 3px}
+.strata{position:relative;width:100%;aspect-ratio:866/780;align-self:center;mix-blend-mode:screen;user-select:none}
+.globe{width:73.903%;aspect-ratio:640/780;position:absolute;top:0;left:1.5%;pointer-events:none}
+.globe img{display:block;position:absolute;width:100%;mix-blend-mode:screen;transition:opacity .42s,filter .42s,transform .6s cubic-bezier(.21,.65,.25,1)}
+.globe.isolated img:not(.lit){opacity:.38}
+.globe img.lit{filter:brightness(1.24);transform:scale(1.022)}
+.tag{position:absolute;display:flex;flex-direction:column;left:78.7%;gap:6px;transform:translateY(-50%);white-space:nowrap;padding:8px 0;min-width:17%;color:var(--ice)}
+.tag:before,.tag:after{content:'';position:absolute;top:50%;pointer-events:none}
+.tag:before{right:calc(100% + 14px);width:var(--len);height:1px;background:currentColor;opacity:.48;transform-origin:right;transition:opacity .3s}
+.tag:after{width:5px;height:5px;border-radius:50%;right:calc(100% + 12px + var(--len));translate:0 -2px;background:currentColor;box-shadow:0 0 12px currentColor}
+.tag span{font-size:clamp(14px,1.14vw,19px);font-weight:450;line-height:1.25}
+.tag strong{font:460 clamp(24px,2.3vw,37px)/1 Body,sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.tag small{font-size:.72em;margin-left:.04em}
+.tag-0{top:23.5%;--len:88%;color:var(--orange)}
+.tag-1{top:50%;--len:71%}
+.tag-2{top:70.4%;--len:90%;color:#adbfde}
+.tag-3{top:88%;--len:162%;color:#9cacc7}
+.tag:hover:before,.tag:focus-visible:before{opacity:1}
+.tag:hover,.tag:focus-visible{color:white}
+.specimen{border-top:1px solid var(--line);height:85px;justify-content:space-between}
+.specimen .mono{font-size:11px;letter-spacing:.069em;color:var(--soft)}
+.specimen b{font-weight:400;margin-inline:6px}
+.figcaption{gap:10px}.figcaption span{color:var(--ink);margin-right:5px}
+.specimen .figcaption:hover{color:var(--ink)}
+.figcaption .icon{width:15px;height:15px}
+.sections{padding-top:40px}
+section{padding-block:clamp(76px,8.5vw,145px);border-bottom:1px solid var(--line)}
+.two{display:grid;grid-template-columns:42% 50%;gap:8%;align-items:center}
+h2{font-size:clamp(53px,5.2vw,92px);line-height:1;letter-spacing:-.054em;margin:30px 0 32px -.035em}
+h2 em{color:#dee2ea}
+h3{font-size:clamp(30px,2.6vw,48px);line-height:1.1;letter-spacing:-.04em;margin-bottom:20px}
+section p+p{margin-top:18px}
+.text-link{color:var(--ink);width:fit-content;gap:9px;padding:12px 0;margin-top:22px;border-bottom:1px solid #626672}
+.lineup figcaption,.terminal figcaption,.rates figcaption{font-size:clamp(18px,1.5vw,25px);font-weight:520;letter-spacing:-.017em}
+.series{margin-top:30px}
+.series-key,.terminal figcaption{justify-content:space-between}
+.series-key,.terminal figcaption span,.selectors .mono,.pick,.source-links,.underplot a{font-size:14px;font-weight:440;color:var(--copy)}
+.dot,.diamond{display:inline-block;width:9px;height:9px;vertical-align:1px;margin-right:9px;background:var(--orange);border-radius:100%}
+.diamond{background:var(--ice);transform:rotate(45deg);border-radius:1px}
+.bar{margin-top:16px;--c:var(--orange)}
+.cool{--c:var(--ice)}
+.bar>div:first-child{display:flex;justify-content:space-between;align-items:center;font-size:16px;line-height:1.35;gap:12px}
+.bar strong{font-weight:530;font-variant-numeric:tabular-nums;color:var(--c);font-size:18px}
+.track{height:7px;background:#1e232d;margin-top:9px}
+.with-median .track{position:relative}
+.with-median .track:after{content:"";position:absolute;left:var(--marker);width:2px;border-inline:1px solid var(--paper);top:-4px;bottom:-4px;background:var(--ink)}
+.midnote{margin-top:18px;color:var(--copy);font-size:14px;line-height:1.5;display:flex;gap:9px;align-items:baseline}
+.midnote i{width:2px;height:11px;background:var(--ink);margin-inline:3px;flex:none}
+.track i{display:block;background:var(--c);height:100%;width:var(--size);transform-origin:left;transition:transform .85s cubic-bezier(.22,.68,.33,1) var(--delay)}
+.js .waiting .track i{transform:scaleX(0)}
+figure>small,.underplot p,#scene-copy,.source-item small,footer p{display:block;font-size:14px;line-height:1.55;color:var(--soft);letter-spacing:.008em}
+figure>small{margin-top:24px;max-width:38em}
+small a,p a,.inline,.underplot a,.source-links a,.film-info a{text-decoration:underline;text-decoration-color:#727883;text-underline-offset:.22em}
+.lab h2{margin-bottom:55px}
+.test{grid-template-columns:49% 44%;gap:7%}
+.rates{margin:30px 0;padding-block:23px;border-block:1px solid var(--line)}
+.rates figcaption{font-size:17px;letter-spacing:0}
+.example{align-self:center}
+.sky{background:radial-gradient(ellipse at 45% 50%,#192739,#0d121a 69%);position:relative;border:1px solid #272e39;overflow:hidden;border-radius:8px}
+.sky-head{display:flex;justify-content:space-between;position:absolute;inset:20px 22px auto;letter-spacing:.05em;color:var(--soft);font-size:10px}
+#skyplot{width:100%;display:block;overflow:visible;margin-block:10px}
+.scene-controls{justify-content:space-between;gap:6px;margin-top:14px}
+.scene-controls div{gap:8px}
+.scene-controls button,#reset{padding:12px 17px;border:1px solid #303641;border-radius:30px;font-size:15px;color:#c7cfdb}
+.scene-controls button:hover,#reset:hover{border-color:#9fa8b6}
+.scene-controls [aria-pressed=true]{background:var(--ink);color:#12151a;border-color:var(--ink)}
+#next{display:grid;place-items:center;padding:0;height:44px;width:44px}
+#scene-copy{margin:16px 0 0;min-height:4.65em;max-width:39em}
+.terminal figcaption{margin-bottom:30px}.terminal .track,.rates .track{height:10px}
+.terminal .bar{margin-top:22px}.terminal .warm{color:var(--orange)}
+.explorer>p{max-width:42em}
+.inline{color:var(--ink)}
+.selectors{display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:24px;margin-top:50px;padding-block:28px;border-top:1px solid var(--line)}
+.selectors .mono{display:flex;align-items:center;font-size:12px}
+.pick{display:block;position:relative;margin-top:12px}
+select{appearance:none;display:block;width:100%;font-size:17px;height:54px;border-radius:6px;border:1px solid #383e49;color:var(--ink);background:var(--panel);padding:0 42px 0 17px;text-overflow:ellipsis}
+select:hover{border-color:var(--soft)}.pick svg{pointer-events:none;position:absolute;right:14px;top:17px}
+#reset{display:flex;gap:6px;align-items:center;border-color:transparent;justify-content:center;height:54px;padding-inline:10px}
+#result{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding:30px 0;border-block:1px solid var(--line)}
+#result span{display:block;font-size:15px;color:var(--copy)}
+#result strong{display:block;font-size:clamp(30px,3vw,56px);line-height:1.1;letter-spacing:-.04em;font-weight:460;margin-top:9px}
+#result small{display:block;font-size:14px;color:var(--soft);margin-top:10px;font-variant-numeric:tabular-nums}
+#inputs{scroll-margin:24px;outline:0}
+.area-tools{display:flex;align-items:center;justify-content:space-between;padding:22px 0 10px;font-size:17px}
+.area-tools .muted{font-size:14px;color:var(--soft)}
+.area-tools button{font-size:14px;color:var(--ink);padding:9px 15px;border:1px solid #4b525c;border-radius:24px}
+.area-tools [aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+#filters{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:0 0 21px}
+#filters button{border-radius:5px;display:flex;position:relative;align-items:center;justify-content:space-between;gap:6px;padding:16px 0 28px;font-size:16px;color:var(--copy);font-variant-numeric:tabular-nums}
+#filters button:before,#filters button:after{content:'';height:6px;position:absolute;left:0;bottom:10px;width:100%;background:#232933}
+#filters button:after{width:var(--length);background:currentColor;transition:width .45s}
+#filters .top-area{color:var(--orange)}
+#filters button:hover,#filters button[aria-pressed=true]{color:#fff}
+#filters button[aria-pressed=true] span:first-child{text-decoration:underline;text-underline-offset:4px}
+#filters:has([aria-pressed=true]) button[aria-pressed=false]{color:#8f9aab}
+#filters button[aria-pressed=true]:after{background:var(--orange)}
+.short{display:none}
+#chart{--cols:minmax(220px,2.3fr) .58fr .7fr .7fr minmax(110px,2fr) 82px}
+.entry,.chart-head{display:grid;grid-template-columns:var(--cols);align-items:center;gap:18px;text-align:right;font-size:16px;font-variant-numeric:tabular-nums}
+.chart-head{padding:15px 0;color:var(--soft);border-bottom:1px solid #3c424b;font-size:14px}
+.chart-head span:first-child,.entry span:first-child{text-align:left}
+.entry{padding:18px 0}
+.entry span:first-child{display:flex;align-items:center;overflow-wrap:anywhere}.entry svg{width:15px;margin-right:10px;color:var(--soft)}
+.entry .barline{height:8px;position:relative}
+.barline:before{content:'';position:absolute;inset:-5px auto -5px var(--origin);width:1px;background:#535c6b}
+.barline i{position:absolute;top:0;bottom:0;background:var(--ice);transform-origin:0 0}
+.barline i.negative{background:var(--orange);transform-origin:100% 0}
+.entry b{font-weight:530}.lead b,.lead span:first-child{color:var(--orange)}
+.rowdetail{padding:0 0 20px 25px;max-width:48em}
+.rowdetail p,.underplot p{font-size:15px}
+.rowdetail small{display:block;font-size:14px;margin-top:9px;color:var(--orange)}
+.underplot{display:flex;justify-content:space-between;align-items:baseline;gap:25px;margin-top:24px}
+.underplot p{max-width:43em}.underplot a{white-space:nowrap}
+.method{padding-bottom:80px}
+.method h2{margin-bottom:50px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+.method details:first-of-type{border-top:1px solid var(--line)}
+.method summary{display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:22px;font-size:clamp(18px,1.55vw,26px);font-weight:460;letter-spacing:-.012em}
+summary:hover,.underplot a:hover,.film-info a:hover{color:var(--orange)}
+.method summary svg{margin-right:5px}summary svg{transition:transform .26s}
+details[open]>summary svg{transform:rotate(45deg)}
+.reading{max-width:50em;padding-bottom:32px}
+.source-grid{max-width:53em}
+.source-item{display:grid;grid-template-columns:1fr 100px 100px;gap:18px;padding:13px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.source-item span:not(:first-child){text-align:right}.source-item svg{width:16px}
+.source-item small{margin-top:3px}
+.source-links{gap:24px;padding:20px 0 32px;flex-wrap:wrap}
+footer{justify-content:space-between;gap:25px;min-height:140px}
+.up{gap:5px}.up svg{transform:rotate(-90deg)}
+.outside .icon,.underplot .icon{overflow:hidden;clip-path:inset(0);margin-right:5px}
+dialog{border:1px solid #363c47;border-radius:12px;padding:0;width:min(1024px,94vw,calc((100dvh - 150px)*1.77));max-height:96dvh;color:var(--ink);background:#101319;overflow:auto}
+dialog.portrait{width:min(94vw,calc((100dvh - 145px)*.5625));min-width:min(250px,94vw)}
+dialog.portrait video{aspect-ratio:9/16}
+dialog video{object-fit:cover}
+dialog video:fullscreen{object-fit:contain;max-height:none}
+dialog video:-webkit-full-screen{object-fit:contain;max-height:none}
+@media(orientation:landscape){dialog.portrait video{object-fit:contain}}
+dialog::backdrop{background:#04060aeb}
+.video-files{margin-top:14px;padding-bottom:0}
+.time{color:var(--orange);font:14px var(--mono);margin-right:12px}
+@media (max-height:490px){
+  dialog .film-info{display:none}
+  dialog:has(#film-error:not([hidden])) .film-info{display:flex}
+  dialog .film-header{padding-block:1px}
+  dialog:not(.portrait){width:min(94vw,calc((100dvh - 65px)*1.77))}
+  dialog video{max-height:calc(100dvh - 65px)}
+}
+body:has(dialog[open]){overflow:hidden}
+video{display:block;width:100%;aspect-ratio:16/9;background:black}
+.film-header,.film-info{padding:10px 20px;justify-content:space-between;font-weight:500}
+.film-header span span{color:var(--soft);font:12px var(--mono)}
+#close{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#242933}#close .icon{transform:rotate(45deg)}
+#close:hover{color:var(--orange)}
+.film-info{padding-block:18px;color:var(--copy)}
+dialog:has(#film-error:not([hidden])) video,dialog:has(#film-error:not([hidden])) #save-film{display:none}
+dialog:has(#film-error:not([hidden])){width:min(94vw,480px)}
+#film-error{padding:22px 20px;border-top:1px solid var(--line)}
+#film-error p{font-size:16px}
+#retry{margin-top:20px;height:44px}
+@media(max-height:490px){.portrait .film-header{padding-inline:9px}.portrait #film-title span{display:none}}
+#skyplot .obs{color:#c5dbff;transition:color .3s ease calc(36ms*var(--i));font-family:var(--mono)}
+#skyplot .matched{opacity:0;transition:opacity .3s ease calc(36ms*var(--i))}
+#skyplot .anchor,#skyplot:not([data-stage="0"]) .obs{color:var(--orange)}
+#skyplot .anchor .matched,#skyplot:not([data-stage="0"]) .matched{opacity:1}
+#others{transition:opacity .6s}
+#path{transition:opacity .4s;opacity:0}
+#path ellipse:first-child{stroke-dashoffset:1;transition:stroke-dashoffset 1.05s}
+#skyplot:not([data-stage="0"]) #others{opacity:.17}
+#skyplot[data-stage="2"] #path{opacity:1}
+#skyplot[data-stage="2"] #path ellipse:first-child{stroke-dashoffset:0}
+@media(prefers-reduced-motion:no-preference){
+  .globe img{animation:separate 1.15s cubic-bezier(.17,.64,.23,1) backwards}
+  .tag{animation:appear .65s ease-out .38s backwards}
+  .barline i{animation:grow .5s cubic-bezier(.17,.64,.23,1) backwards}
+  dialog[open]{animation:appear .2s ease-out backwards}
+}
+@keyframes separate{from{transform:translateY(var(--from));opacity:.3}}
+@keyframes appear{from{opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(max-width:1100px){
+  :root{--gutter:4.5vw;--basis:91vw}
+  .hero{grid-template-columns:42% 58%;min-height:clamp(540px,71svh,710px)}
+  .tag{left:78%}.tag-3{--len:143%}.tag span{font-size:13px}
+  .deck{font-size:18px}.actions{gap:20px}.primary{padding-inline:16px;font-size:15px;height:50px}.plain{font-size:14px}
+  .two{gap:6%;grid-template-columns:44% 50%}.test{grid-template-columns:48% 46%}
+  .scene-controls button{font-size:14px;padding-inline:12px}
+  .entry,.chart-head{gap:10px;font-size:14px}
+  #filters{gap:0 20px}#filters button{font-size:14px}
+}
+@media(min-width:881px) and (max-width:970px){
+  .actions{gap:13px}.actions .primary{padding-inline:13px;font-size:14px}.actions .plain{gap:5px}
+  .actions .duration{margin-left:2px;padding-left:8px}
+  h1{font-size:8.15vw}
+}
+@media(max-width:880px){
+  :root{--gutter:5.8vw}
+  .mast{height:72px}.mast nav{position:static;translate:none}.outside{display:none}
+  .hero{grid-template-columns:1fr;gap:22px;justify-items:center;padding-block:70px 32px}
+  .headline{text-align:center;max-width:630px}.ray,.actions{justify-content:center}
+  h1{font-size:clamp(70px,10.4vw,92px);margin:32px 0 22px;line-height:1}
+  h1 br{display:none}h1 em{margin-right:.2em}
+  .deck{max-width:29em;margin-inline:auto}.actions{margin-top:28px}
+  .strata{width:min(97%,570px)}.tag-3{--len:138%}
+  .specimen{height:70px}.specimen .mono{font-size:10px}.sections{padding-top:0}
+  .two{grid-template-columns:1fr;gap:45px}
+  .test-copy{grid-row:1}.test{gap:32px}
+  .two>div:first-child p,.test-copy p{max-width:37em}
+  h2 br{display:none}
+  .lab h2{margin-bottom:25px}.lab h3{font-size:24px}
+  .example{max-width:600px}.lineup,.terminal{max-width:680px}
+  #chart{--cols:minmax(172px,1.8fr) .6fr .7fr .7fr 1.1fr 60px}
+  .selectors{gap:14px}.selectors label{min-width:0}
+  #filters{grid-template-columns:1fr 1fr;gap:0 28px}
+  #filters button{font-size:15px} .long{display:none}.short{display:initial}
+  .underplot{display:block}.underplot a{display:inline-block;margin-top:12px}
+  footer{flex-wrap:wrap;min-height:auto;padding:35px 0}footer p{order:3;width:100%}
+}
+@media(max-width:620px){
+  :root{--gutter:6vw}
+  .mast{height:66px}.brand{font-size:19px;gap:7px}.brand img{width:27px;height:27px}
+  .mast nav{gap:17px}.mast nav a{font-size:14px}.mast nav a:first-child{display:none}
+  .hero{padding-block:48px 28px;gap:26px}
+  h1{margin:26px 0 20px;font-size:12.1vw;line-height:1.02;letter-spacing:-.045em}
+  .deck{font-size:clamp(16px,4.25vw,18px);line-height:1.48;max-width:25em;text-wrap:balance}
+  .ray:before{width:23px}.eyebrow{font-size:10.5px;gap:10px}
+  .actions{gap:20px;margin-top:24px}.primary{font-size:14px;padding-inline:14px;gap:7px;height:46px}.duration{padding-left:9px;margin-left:2px;font-size:11px}.plain{font-size:14px;gap:4px}
+  .strata{width:103%;margin-left:-3%}
+  .tag{left:76%;gap:3px;padding:5px 0}.tag span{font-size:12px}.tag strong{font-size:21px}
+  .tag:before{right:calc(100% + 8px)}.tag:after{right:calc(100% + 6px + var(--len));width:4px;height:4px}
+  .tag-0{--len:74%}.tag-1{--len:56%}.tag-2{--len:76%}.tag-3{--len:104%}
+  .specimen{height:58px;justify-content:space-between}.specimen .date-note,.figcaption span{display:none}.figcaption{gap:5px}.specimen .mono{font-size:9.5px;letter-spacing:.025em}
+  section{padding-block:64px}h2{font-size:clamp(42px,10.6vw,60px);margin:24px 0 22px;text-wrap:balance}
+  .two{gap:32px}p{font-size:17px}
+  .track{height:6px}.bar>div:first-child{font-size:15px}.bar strong{font-size:16px}
+  .text-link{margin-top:12px}.rates{margin:24px 0}.rates figcaption{font-size:16px}
+  .scene-controls div{gap:6px}.scene-controls button{font-size:13px;padding:11px 12px}#next{width:40px;height:40px}
+  .sky-head{inset:12px 14px auto;font-size:9px}
+  .series-key{font-size:13px}
+  .selectors{grid-template-columns:1fr auto;position:relative;margin-top:30px;gap:18px;padding-block:24px}
+  .selectors label{grid-column:1/-1}#reset{position:absolute;right:0;top:9px;height:42px;font-size:14px}
+  .pick{margin-top:8px}select{font-size:16px;height:50px}.pick svg{top:15px}
+  .selectors .mono{font-size:11px}
+  #result{grid-template-columns:1fr 1fr;gap:22px 12px;padding:23px 0}
+  #result div:first-child{grid-column:1/-1}#result span,#result small{font-size:13px}#result strong{font-size:28px}
+  #filters{gap:0 22px;padding-bottom:18px}#filters button{font-size:14px;flex-direction:column;align-items:flex-start;gap:4px;padding:10px 0 24px}
+  #filters button:before,#filters button:after{height:4px}
+  .area-tools{padding:16px 0 2px;font-size:15px}.area-tools .muted{font-size:12px}
+  #chart{--cols:minmax(0,1fr) 47px 47px 53px}
+  .chart-head,.entry{font-size:13px;gap:7px}.chart-head{font-size:12px}
+  .weight,.chart-head .graph{display:none}.entry .barline{grid-column:1/-1;grid-row:2;height:5px;margin-top:8px}
+  .entry{padding:17px 0}.entry svg{margin-right:5px;width:13px}
+  .rowdetail{padding-left:0}
+  .method h2{margin-bottom:29px}.method summary{font-size:18px;padding-block:20px}
+  .source-item{grid-template-columns:1fr 66px 56px;gap:10px;font-size:15px}
+  .source-item.mono{font-size:10px;letter-spacing:.015em}.source-item small{font-size:12px}
+  .source-links{gap:14px}.film-header,.film-info{padding:10px 12px}
+  .film-info a{font-size:14px}
+}
+@media(max-width:385px){
+  .mast nav{gap:12px}.mast nav a{font-size:13px}.nav-extra{display:none}.brand{white-space:nowrap}.duration{display:none}
+  .actions{gap:16px}.scene-controls button{padding-inline:9px;font-size:12px}
+  .tag span{font-size:11px}.tag strong{font-size:18px}.tag-3{white-space:normal}
+  .tag-3{width:24%}
+  .specimen .mono{letter-spacing:.008em;font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  :root{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+.counter h2{margin-bottom:56px}
+.counter-body{display:grid;grid-template-columns:36% 58%;gap:6%;align-items:start}
+.dial{margin-top:27px;border-block:1px solid var(--line);padding-block:22px}
+.dial .weight-label,.range-ends,.gap-means,.gap-amount,.shifts figcaption,.legend,.ruler{display:flex;align-items:baseline;justify-content:space-between}
+.dial .weight-label,.shifts figcaption{font-size:clamp(18px,1.5vw,25px);font-weight:510;letter-spacing:-.017em}
+.dial output{font-size:29px;color:var(--orange);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#science-weight{width:100%;height:44px;margin:6px 0 -3px;display:block;background:transparent;appearance:none;cursor:pointer;accent-color:var(--orange);--bar:linear-gradient(to right,var(--orange) 0% var(--progress),#3d444f var(--progress) 100%)}
+#science-weight:focus-visible{outline:2px solid var(--orange);outline-offset:5px}
+#science-weight::-webkit-slider-runnable-track{height:5px;background:var(--bar);border-radius:6px}
+#science-weight::-moz-range-track{height:5px;background:var(--bar);border-radius:6px}
+#science-weight::-webkit-slider-thumb{appearance:none;position:relative;height:21px;width:21px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px #ff9b6216;border:2px solid #ffcdae;margin-top:-8px}
+#science-weight::-moz-range-thumb{height:18px;width:18px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px #ff9b6216;border:2px solid #ffcdae}
+.range-ends button{font-size:15px;color:var(--copy);padding:9px 0}
+.range-ends [aria-pressed=true],.range-ends button:hover{color:var(--orange)}
+#weight-hint,.shifts figcaption span,.legend,.shift-head,.gap-amount span:last-child{color:var(--soft);font-weight:400;font-size:14px;line-height:1.48;letter-spacing:.005em}
+#weight-hint{margin-top:6px;text-wrap:pretty}
+.rank-shift{margin-top:18px;font-size:16px;line-height:1.48;color:var(--copy);min-height:3em}
+.gap-live{font-variant-numeric:tabular-nums}
+.gap-means{margin:23px 0;gap:10px;color:var(--copy);font-size:16px}
+.gap-means b{font-weight:500;color:var(--ink);margin-left:7px}
+.gap-amount{color:var(--copy);align-items:center;font-size:17px;gap:8px}
+.gap-amount strong{font-size:clamp(36px,3.4vw,56px);color:var(--ink);font-weight:470;letter-spacing:-.045em;margin-inline:5px}
+.gap-amount span:last-child{font-size:15px;color:var(--orange)}
+.shifts{font-variant-numeric:tabular-nums}
+.legend{justify-content:start;gap:23px;margin:18px 0 32px}
+.legend i,.dumbbell i{display:inline-block;height:11px;width:11px;border:1.5px solid currentColor;background:var(--paper);border-radius:50%;margin-right:7px}
+.legend>span:nth-child(2) i,.to{background:currentColor}
+.shift-head,.shift{display:grid;grid-template-columns:1.6fr 1.55fr .62fr .62fr .7fr;text-align:right;gap:16px;align-items:center}
+.shift-head>span:first-child,.model-label{text-align:left}
+.shift-head{border-bottom:1px solid #424852;padding-bottom:13px}
+.ruler i{font-style:normal;font:12px var(--mono)}
+.shift{padding:20px 0;border-bottom:1px solid var(--line);font-size:clamp(15px,1.14vw,19px);min-height:68px}
+.shift .now{font-weight:550}
+.was{color:var(--soft)}.delta{color:var(--c)}
+.warm{--c:var(--orange)}
+.dumbbell{height:2px;position:relative;display:block;background:#333a45;margin-inline:7px;color:var(--c)}
+.dumbbell i{position:absolute;top:50%;margin:0;translate:-50% -50%}
+.dumbbell .from{left:var(--from);border-color:var(--ink)}
+.dumbbell .to{left:var(--to);background:var(--c);border-color:var(--c);transition:left .27s ease-out}
+.dumbbell .path{position:absolute;left:min(var(--from),var(--to));right:calc(100% - max(var(--from),var(--to)));top:0;height:2px;background:currentColor;transition:left .27s ease-out,right .27s ease-out}
+@media(max-width:1230px){
+  .nav-long{display:none}
+  .counter-body{grid-template-columns:35% 60%;gap:5%}
+  .shift-head,.shift{gap:12px}
+  .gap-means,.gap-amount span:last-child{font-size:14px}
+  .gap-means b{margin-left:4px}
+}
+@media(max-width:1000px){
+  .counter-body{grid-template-columns:1fr;gap:48px}.counter h2{margin-bottom:26px}
+  .experiment{max-width:650px}.shifts{max-width:770px}
+  .shift{font-size:16px}
+}
+@media(max-width:620px){
+  .mast nav a:last-child,.nav-extra{display:none}
+  .counter-body{gap:36px}
+  .shift,.shift-head{grid-template-columns:1fr 48px 48px 56px;gap:7px;font-size:14px}
+  .shift-head{font-size:12px}
+  .shift{padding:15px 0 21px}
+  .dumbbell{grid-row:2;grid-column:1/-1;margin-top:8px}
+  .ruler{display:none}
+  .model-label{line-height:1.25;overflow-wrap:anywhere}
+  .legend{flex-wrap:wrap;gap:6px 17px;margin:14px 0 21px}
+  .legend,.shifts figcaption span{font-size:13px}
+  .gap-means,.gap-amount span:last-child{font-size:15px}
+}
+@media(max-width:370px){
+  .gap-means,.gap-amount span:last-child{font-size:13px}
+  .gap-means b{margin-left:1px}
+  .shift,.shift-head{grid-template-columns:1fr 41px 41px 47px;font-size:13px}
+  .shift-head{font-size:12px}
+  .gap-amount strong{font-size:32px}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to the story</a>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="go" viewBox="0 0 20 20"><path d="M4 10h12M10 4l6 6-6 6"/></symbol>
+  <symbol id="play" viewBox="0 0 20 20"><path stroke="none" fill="currentColor" d="M5 3.8q0-1.4 1.25-.74l10.1 6.1q1.2.8 0 1.66l-10.1 6.12Q5 17.6 5 16.2Z"/></symbol>
+  <symbol id="plus" viewBox="0 0 20 20"><path d="M3 10h14M10 3v14"/></symbol>
+  <symbol id="down" viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></symbol>
+</svg>
+<header class="container mast">
+  <a class="brand" href="#top"><img src="./mark.svg" width="34" height="34" alt="">Index Notes</a>
+  <nav aria-label="Main"><a href="#story">The story</a><a href="#without-science">What if<span class="nav-long"> we drop science</span>?</a><a href="#compare">Compare<span class="nav-extra"> models</span></a><a href="#method">Method</a></nav>
+  <a class="outside" href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener">Artificial Analysis <svg class="icon ext"><use href="#go"/></svg></a>
+</header>
+<main id="main">
+<div class="cover">
+<div class="container hero">
+  <div class="headline">
+    <div class="eyebrow ray">Intelligence Index &nbsp;·&nbsp; v5.0.2</div>
+    <h1>The <em>science</em><br>gap.</h1>
+    <p class="deck">Three Chinese open-weight models trail three proprietary leaders by about 22 points. Two science tests account for <strong>44% of that gap.</strong></p>
+    <div class="actions">
+      <button class="primary" data-play><svg class="icon"><use href="#play"/></svg>Watch the film<span class="duration">0:30</span></button>
+      <a class="plain" href="#story">Explore the data <svg class="icon south"><use href="#go"/></svg></a>
+    </div>
+  </div>
+  <figure class="strata" aria-labelledby="figure-title">
+    <div class="globe" aria-hidden="true"><img src="./art/layer-2.webp" alt="" fetchpriority="high" style="top:0.2564102564102564%;height:47.179487179487175%;--from:25.5%;--i:0" data-layer="2"><img src="./art/layer-3.webp" alt="" fetchpriority="high" style="top:31.538461538461537%;height:37.69230769230769%;--from:8.5%;--i:1" data-layer="3"><img src="./art/layer-1.webp" alt="" fetchpriority="high" style="top:54.35897435897436%;height:31.538461538461537%;--from:-8.5%;--i:2" data-layer="1"><img src="./art/layer-0.webp" alt="" fetchpriority="high" style="top:73.84615384615385%;height:25.8974358974359%;--from:-25.5%;--i:3" data-layer="0"></div>
+    <div class="labels"><a class="tag tag-0" href="#compare" data-preset="open,proprietary,2" data-slice="2" aria-label="Explore Science, 43.7% of the gap"><span>Science</span><strong>43.7<small>%</small></strong></a><a class="tag tag-1" href="#compare" data-preset="open,proprietary,3" data-slice="3" aria-label="Explore General, 32.1% of the gap"><span>General</span><strong>32.1<small>%</small></strong></a><a class="tag tag-2" href="#compare" data-preset="open,proprietary,1" data-slice="1" aria-label="Explore Coding, 17.1% of the gap"><span>Coding</span><strong>17.1<small>%</small></strong></a><a class="tag tag-3" href="#compare" data-preset="open,proprietary,0" data-slice="0" aria-label="Explore Knowledge work, 7.1% of the gap"><span>Knowledge work</span><strong>7.1<small>%</small></strong></a></div>
+    <figcaption id="figure-title" class="sr">Each slice represents a category’s share of the 22.49-point reconstructed gap. Select a category to inspect its tests.</figcaption>
+  </figure>
+</div>
+<div class="container specimen">
+  <span class="mono">17 Dec 2026 <span class="date-note"><b>·</b> Model snapshot</span></span>
+  <a class="figcaption mono" href="#compare"><span>Fig. 01</span> Reconstructed gap · 22.49 pts <svg class="icon ext"><use href="#go"/></svg></a>
+</div>
+</div>
+<div class="container sections">
+<section id="story" class="story two">
+  <div>
+    <div class="eyebrow"><b>01</b> The comparison</div>
+    <h2>Six models. <br><em>One index.</em></h2>
+    <p>Artificial Analysis gives up to 25 points each for science, general knowledge and reasoning, coding, and knowledge work.</p>
+    <p>The three Chinese models average <strong>41.00</strong> on the 100-point scale. All three beat the median for open-weight models of similar size. The proprietary group averages <strong>63.33</strong>.</p>
+    <p>Which of the nine tests puts the most distance between them?</p>
+    <a class="text-link" href="#selection" data-method>Why these six? <svg class="icon south"><use href="#go"/></svg></a>
+  </div>
+  <figure class="lineup">
+    <figcaption>Published Intelligence Index scores</figcaption>
+    <div class="series">
+    <div class="series-key"><span><i class="dot"></i>Chinese open weights</span><span>Mean &nbsp;41.00</span></div>
+    <div class="scale with-median" style="--marker:25%"><div class="bar warm" style="--size:47%;--delay:0ms"><div><span>Kimi K3.1 Pro</span><strong>47</strong></div><div class="track"><i></i></div></div><div class="bar warm" style="--size:41%;--delay:65ms"><div><span>DeepSeek V4.1 Flash 1214</span><strong>41</strong></div><div class="track"><i></i></div></div><div class="bar warm" style="--size:35%;--delay:130ms"><div><span>Tencent Hy4</span><strong>35</strong></div><div class="track"><i></i></div></div></div>
+    <div class="midnote"><i></i>25 · Median for open weights above 150B parameters</div></div><div class="series">
+    <div class="series-key"><span><i class="diamond"></i>Proprietary models</span><span>Mean &nbsp;63.33</span></div>
+    <div class="scale " style="--marker:25%"><div class="bar cool" style="--size:65%;--delay:195ms"><div><span>Claude Fable 5.2</span><strong>65</strong></div><div class="track"><i></i></div></div><div class="bar cool" style="--size:63%;--delay:260ms"><div><span>GPT-6.3 Astra</span><strong>63</strong></div><div class="track"><i></i></div></div><div class="bar cool" style="--size:62%;--delay:325ms"><div><span>Gemini 4 Neon</span><strong>62</strong></div><div class="track"><i></i></div></div></div>
+    </div>
+    <small>Scores from <a target="_blank" rel="noopener" href="https://artificialanalysis.ai/leaderboards/models">Artificial Analysis</a>. The published averages differ by 22.33 points. We estimate 22.49 from the test results. <a href="#calculation" data-method>Why the difference?</a></small>
+  </figure>
+</section>
+<section class="lab" id="science">
+  <div class="eyebrow"><b>02</b> The largest difference</div>
+  <h2>Science in <em>practice.</em></h2>
+  <div class="two test">
+    <div class="example">
+      <div class="sky">
+        <div class="sky-head mono"><span>Example task</span><span>Illustration</span></div>
+        <svg viewBox="0 0 540 340" aria-hidden="true" id="skyplot"></svg>
+      </div>
+      <div class="scene-controls">
+        <div role="group" aria-label="Asteroid illustration">
+          <button data-step="0" aria-pressed="true">Observations</button>
+          <button data-step="1" aria-pressed="false">Matches</button>
+          <button data-step="2" aria-pressed="false">Orbit</button>
+        </div>
+        <button id="next" aria-label="Next illustration step"><svg class="icon"><use href="#go"/></svg></button>
+      </div>
+      <p id="scene-copy" aria-live="polite">A file mixes observations of several objects. Only the first reading is known to belong to the target asteroid.</p>
+    </div>
+    <div class="test-copy">
+      <h3>Can you track one asteroid?</h3>
+      <p>In <a href="https://artificialanalysis.ai/evaluations/terminal-bench-science" target="_blank" rel="noopener">one of 70 tasks</a> on Terminal-Bench-Science, a model must find the observations that belong together, then calculate the asteroid’s position and velocity. It can use code. Every check has to pass.</p>
+      <figure class="rates">
+        <figcaption>Average pass rate across all 70 tasks</figcaption>
+        <div class="bar warm" style="--size:25.900000000000002%;--delay:0ms"><div><span>Chinese open weights</span><strong>25.9%</strong></div><div class="track"><i></i></div></div><div class="bar cool" style="--size:74.1%;--delay:65ms"><div><span>Proprietary models</span><strong>74.1%</strong></div><div class="track"><i></i></div></div>
+      </figure>
+      <p>This test carries 15% of the index. A <strong>48.2 percentage point</strong> difference in pass rates contributes <strong class="heat">7.23 points</strong> to the gap. Physics problems on CritPt add <strong>2.60</strong>, bringing science to <strong>9.83 points</strong>.</p>
+    </div>
+  </div>
+</section>
+<section id="without-science" class="counter" aria-labelledby="counter-title">
+  <div class="eyebrow"><b>03</b> Scoring experiment</div>
+  <h2 id="counter-title">What if science <em>didn’t count?</em></h2>
+  <div class="counter-body">
+    <div class="experiment">
+      <p>Remove both science tests and the gap narrows by <strong>5.61 points</strong>, or about <strong>25%</strong>. The other three areas each grow from a quarter to a third of the score.</p>
+      <div class="dial">
+        <div class="weight-label"><label for="science-weight">Science weight</label><output id="weight-value" for="science-weight">0%</output></div>
+        <input type="range" value="0" id="science-weight" min="0" max="25" step="1" aria-describedby="weight-hint">
+        <div class="range-ends"><button data-weight="0">No science</button><button data-weight="25">Original · 25%</button></div>
+        <div id="weight-hint">Move the slider to change the weight. The other areas split the rest equally.</div>
+      </div>
+      <div class="gap-live" role="status" aria-atomic="true"></div>
+      <p class="rank-shift"></p>
+    </div>
+    <figure class="shifts">
+      <figcaption>Estimated scores <span>Out of 100</span></figcaption>
+      <div class="legend"><span><i></i> Original weights</span><span><i></i> <span id="legend-weight">No science</span></span></div>
+      <div class="shift-head" aria-hidden="true"><span>Model</span><span class="ruler"><i>30</i><i>50</i><i>70</i></span><span>Before</span><span>After</span><span>Change</span></div>
+      <div id="model-shifts"></div>
+      <small>Dots show scores from 30 to 70. Both columns use reconstructed scores. Changes use the unrounded values. <a href="#weight-method" data-method>Check the formula</a></small>
+    </figure>
+  </div>
+</section>
+<section class="two bright" id="strength">
+  <div>
+    <div class="eyebrow"><b>04</b> A closer contest</div>
+    <h2>Where open <br>models <em>keep up.</em></h2>
+    <p>On knowledge work, just <strong>1.59 of 25 points</strong> separate the groups. These tests ask models to prepare professional documents, automate tasks and read long PDFs.</p>
+    <p>Individual models can also pull ahead. On coding tasks in Terminal-Bench 4.1, <strong>Kimi K3.1 Pro</strong> beats all three proprietary models in this sample.</p>
+    <button class="text-link" data-preset="kimi,proprietary,1">Compare Kimi on coding <svg class="icon south"><use href="#go"/></svg></button>
+  </div>
+  <figure class="terminal">
+    <figcaption>Terminal-Bench 4.1 <span>Pass rate</span></figcaption>
+    <div class="bar warm" style="--size:68.2%;--delay:0ms"><div><span>Kimi K3.1 Pro</span><strong>68.2%</strong></div><div class="track"><i></i></div></div><div class="bar cool" style="--size:65.2%;--delay:65ms"><div><span>Gemini 4 Neon</span><strong>65.2%</strong></div><div class="track"><i></i></div></div><div class="bar cool" style="--size:63.6%;--delay:130ms"><div><span>GPT-6.3 Astra</span><strong>63.6%</strong></div><div class="track"><i></i></div></div><div class="bar cool" style="--size:61.6%;--delay:195ms"><div><span>Claude Fable 5.2</span><strong>61.6%</strong></div><div class="track"><i></i></div></div>
+    <small>Terminal-Bench 4.1 measures command-line problem solving. It is a separate test from Terminal-Bench-Science.</small>
+  </figure>
+</section>
+<section class="explorer" id="compare" aria-labelledby="compare-title">
+  <div class="eyebrow"><b>05</b> Interactive breakdown</div>
+  <h2 id="compare-title">Make your <em>comparison.</em></h2>
+  <p>Terminal-Bench-Science contributes the most points in all nine pairings of the six models. Science leads as a category in eight. <button class="inline" data-preset="ds,neon,all">See the exception</button></p>
+  <div class="selectors" id="inputs" tabindex="-1">
+    <label><span class="mono"><i class="dot"></i> Open weights</span><span class="pick"><select id="open-model"><option value="open">Three-model average</option><option value="kimi">Kimi K3.1 Pro</option><option value="ds">DeepSeek V4.1 Flash 1214 · Max</option><option value="hy4">Tencent Hy4</option><optgroup label="Outside the main sample"><option value="ling">Ling 3.2 Flash</option><option value="mistral">Mistral 5 Flash · Max</option></optgroup></select><svg class="icon"><use href="#down"/></svg></span></label>
+    <label><span class="mono"><i class="diamond"></i> Proprietary</span><span class="pick"><select id="closed-model"><option value="proprietary">Three-model average</option><option value="claude">Claude Fable 5.2 · Max</option><option value="gpt">GPT-6.3 Astra · Persistent</option><option value="neon">Gemini 4 Neon · Xhigh</option></select><svg class="icon"><use href="#down"/></svg></span></label>
+    <button id="reset"><svg class="icon" viewBox="0 0 20 20"><path d="M3 3v5h5M3 8a7 7 0 1 1 .7 6"/></svg>Reset</button>
+  </div>
+  <div id="result" aria-live="polite" aria-atomic="true"></div>
+  <div class="area-tools"><span>Gap by area <span class="muted">&middot; select to filter</span></span><button data-area="all" aria-pressed="true">All tests</button></div>
+  <div id="filters" role="group" aria-label="Show benchmarks by area">
+    <button data-area="2" aria-pressed="false">Science</button><button data-area="3" aria-pressed="false">General</button><button data-area="1" aria-pressed="false">Coding</button><button data-area="0" aria-pressed="false">Knowledge work</button>
+  </div>
+  <div id="chart" role="region" aria-label="Weighted point differences"></div>
+  <div class="underplot"><p>Positive points favor the proprietary selection. Negative points favor the open-weight selection. Select a row for the calculation.</p><a href="#calculation" data-method>How the math works <svg class="icon south"><use href="#go"/></svg></a></div>
+</section>
+<section class="method" id="method">
+  <div class="eyebrow"><b>06</b> Method &amp; sources</div>
+  <h2>Behind the <em>numbers.</em></h2>
+  <details id="selection"><summary>How were the models chosen? <svg class="icon"><use href="#plus"/></svg></summary>
+    <div class="reading">
+      <p>We selected three high-scoring open-weight models from different Chinese developers and three high-scoring proprietary models from Anthropic, OpenAI and Google. All six have detailed results for the same nine evaluations in <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">Artificial Analysis Intelligence Index v5.0.2</a>. The charts give each model in its group equal weight. Each of the three Chinese models has more than 150 billion parameters. All three model pages report a median score of 25 for open-weight peers above that size.</p>
+      <p>Open weights means the trained parameters are available under the developer’s license. Terms vary. Access to weights does not necessarily include the training data or training code. The developers publish the weights here for <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro" target="_blank" rel="noopener">Kimi K3.1 Pro</a>, <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">DeepSeek V4.1 Flash 1214</a>, <a href="https://huggingface.co/tencent/Hy4" target="_blank" rel="noopener">Tencent Hy4</a>.</p>
+      <p>Ling 3.2 Flash and Mistral 5 Flash are optional comparisons in the explorer. Neither contributes to the headline figures or film. We use the effort levels in the benchmark lists on the linked model pages. For GPT-6.3 Astra that means Persistent, which scored 63. Max scored 64.</p>
+    </div>
+  </details>
+  <details id="calculation"><summary>Why do the two gaps differ? <svg class="icon"><use href="#plus"/></svg></summary>
+    <div class="reading">
+      <p>The displayed model scores give a group difference of <strong>22.33 points</strong>. Rebuilding the scores from the public test results gives <strong>22.49 points</strong> (63.04 versus 40.55). Artificial Analysis rounds its public results and freezes AA-Briefcase ratings at inclusion. The visible ratings can change. We leave the 0.16-point difference unallocated.</p>
+      <p>For each test, we subtract the open-weight mean from the proprietary mean and multiply by its share of the index. For example, (74.1 − 25.9) × 0.15 = 7.23 points. We use full precision until display, so rounded rows may not sum exactly.</p>
+      <p>We convert AA-Briefcase Elo to a 0–100 scale by subtracting 500, dividing by 20 and limiting the result to that range. AA-Omniscience contributes twice, through accuracy (10%) and one minus its hallucination rate (5%). That gives ten components from nine tests.</p>
+      <p>In the opening diagram, each slice’s volume represents its fraction of the reconstructed gap. The science share is 9.83 divided by 22.49, or 43.7%. The explorer recalculates the breakdown for your selections. The story and film keep the original six models.</p>
+    </div>
+  </details>
+  <details id="weight-method"><summary>Why does removing science shrink the gap by only 25%? <svg class="icon"><use href="#plus"/></svg></summary>
+    <div class="reading">
+      <p>Science contributes 9.83 points, or 43.7% of the estimated 22.49-point gap. Taking those points out leaves a difference of 12.66 on a scale that now ends at 75. Returning to a 100-point scale enlarges the remaining differences.</p>
+      <p>For each model, subtract its two weighted science results and divide the remainder by 0.75. For Kimi K3.1 Pro, (46.461 − 10.095) ÷ 0.75 gives 48.49. We keep the relative weights of all seven remaining tests intact.</p>
+      <p>On the new scale, the open-weight group averages 43.09 and the proprietary group averages 59.97. The gap falls to 16.88, a drop of 24.94%. This changes the grading formula while holding the models’ actual performance fixed.</p>
+      <a href="./without-science.csv" download class="text-link">Download the calculations <svg class="icon south"><use href="#go"/></svg></a>
+    </div>
+  </details>
+  <details id="limits"><summary>What can these scores tell us? <svg class="icon"><use href="#plus"/></svg></summary>
+    <div class="reading">
+      <p>This is a comparison of selected model configurations on a mostly English-language evaluation suite. It locates the score differences. It cannot tell us whether country, openness, training data or compute caused them. It does not measure performance in every language, value for money or suitability for a specific job.</p>
+      <p>The colored orbital diagram illustrates the steps in one task. Its dots are synthetic. The percentages beside it cover the full benchmark, averaged over three attempts per task. They do not report how any one model did on that asteroid problem.</p>
+    </div>
+  </details>
+  <details id="sources"><summary>Source pages and score check <svg class="icon"><use href="#plus"/></svg></summary>
+    <div class="reading"><p>Source data from <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener">Artificial Analysis</a>, checked 17 December 2026. Links lead to live pages that may change. For the component results, see the benchmark list in each model’s FAQ.</p></div>
+    <div class="source-grid"><div class="source-item mono"><span>Model &amp; setting</span><span>Published</span><span>Rebuilt</span></div><div class="source-item"><a href="https://artificialanalysis.ai/models/kimi-k3-1-pro" target="_blank" rel="noopener">Kimi K3.1 Pro <svg class="icon ext"><use href="#go"/></svg><small>Single setting</small></a><span>47</span><span>46.46</span></div><div class="source-item"><a href="https://artificialanalysis.ai/models/deepseek-v4-1-flash" target="_blank" rel="noopener">DeepSeek V4.1 Flash 1214 <svg class="icon ext"><use href="#go"/></svg><small>Max</small></a><span>41</span><span>40.64</span></div><div class="source-item"><a href="https://artificialanalysis.ai/models/tencent-hy4" target="_blank" rel="noopener">Tencent Hy4 <svg class="icon ext"><use href="#go"/></svg><small>Single setting</small></a><span>35</span><span>34.55</span></div><div class="source-item"><a href="https://artificialanalysis.ai/models/claude-fable-5-2" target="_blank" rel="noopener">Claude Fable 5.2 <svg class="icon ext"><use href="#go"/></svg><small>Max, Default Fallback</small></a><span>65</span><span>64.69</span></div><div class="source-item"><a href="https://artificialanalysis.ai/models/gpt-6-3-astra" target="_blank" rel="noopener">GPT-6.3 Astra <svg class="icon ext"><use href="#go"/></svg><small>Persistent</small></a><span>63</span><span>62.95</span></div><div class="source-item"><a href="https://artificialanalysis.ai/models/gemini-4-neon" target="_blank" rel="noopener">Gemini 4 Neon <svg class="icon ext"><use href="#go"/></svg><small>Xhigh</small></a><span>62</span><span>61.48</span></div><div class="source-item"><a href="https://artificialanalysis.ai/models/ling-3-2-flash" target="_blank" rel="noopener">Ling 3.2 Flash <svg class="icon ext"><use href="#go"/></svg><small>Single setting · Extra comparison</small></a><span>33</span><span>32.66</span></div><div class="source-item"><a href="https://artificialanalysis.ai/models/mistral-5-0-flash" target="_blank" rel="noopener">Mistral 5 Flash <svg class="icon ext"><use href="#go"/></svg><small>Max · Extra comparison</small></a><span>40</span><span>40.38</span></div></div>
+    <div class="source-links">
+      <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" target="_blank" rel="noopener">Index methodology <svg class="icon ext"><use href="#go"/></svg></a>
+      <a href="https://artificialanalysis.ai/evaluations/terminal-bench-science" target="_blank" rel="noopener">Science tasks <svg class="icon ext"><use href="#go"/></svg></a>
+      <a href="./analysis.csv" download>Group calculations (.csv) <svg class="icon south"><use href="#go"/></svg></a>
+      <a href="./model-results.csv" download>Individual results (.csv) <svg class="icon south"><use href="#go"/></svg></a>
+    </div>
+  </details>
+  <details id="transcript"><summary>Film transcript and downloads <svg class="icon"><use href="#plus"/></svg></summary>
+    <div class="reading"><p><span class="time">00:00</span><strong>Why the 22-point gap?</strong> Three Chinese open-weight models average 41.00 on the published Artificial Analysis Intelligence Index. Three proprietary models average 63.33.</p><p><span class="time">00:05</span><strong>Two science tests account for 44% of the gap.</strong> Of the 22.49 points we estimate from individual results, science contributes 9.83, general 7.21, coding 3.85 and knowledge work 1.59.</p><p><span class="time">00:10</span><strong>The largest test gap is 7.23 points.</strong> Across 70 Terminal-Bench-Science tasks, the open-weight models average 25.9% and proprietary models average 74.1%. Multiply the difference of 48.2 percentage points by the test’s 15% weight.</p><p><span class="time">00:15</span><strong>On terminal coding tasks, Kimi leads.</strong> On Terminal-Bench 4.1, Kimi K3.1 Pro scores 68.2%, followed by Gemini 4 Neon at 65.2%, GPT-6.3 Astra at 63.6% and Claude Fable 5.2 at 61.6%.</p><p><span class="time">00:20</span><strong>What if science didn’t count?</strong> Give each remaining area a third of the score. The estimated Chinese open-weight average rises from 40.55 to 43.09. The proprietary average falls from 63.04 to 59.97.</p><p><span class="time">00:25</span><strong>The gap is about 25% smaller.</strong> With the same six models on the same 100-point scale, the estimated gap shrinks from 22.49 to 16.88 points.</p>
+    <div class="source-links video-files">
+      <a href="./the-science-gap.mp4" download>Landscape MP4 <svg class="icon south"><use href="#go"/></svg></a>
+      <a href="./the-science-gap-vertical.mp4" download>Vertical MP4 <svg class="icon south"><use href="#go"/></svg></a>
+    </div></div>
+  </details>
+</section>
+</div>
+</main>
+<footer class="container"><a class="brand" href="#top"><img src="./mark.svg" width="30" height="30" alt="">Index Notes</a>
+  <p>Independent analysis using data from <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener">Artificial Analysis</a>.</p>
+  <a class="up" href="#top">Back to top <svg class="icon"><use href="#go"/></svg></a>
+</footer>
+<dialog aria-labelledby="film-title">
+  <div class="film-header"><span id="film-title">The science gap <span> / 00:30</span></span><button id="close" aria-label="Close film"><svg class="icon"><use href="#plus"/></svg></button></div>
+  <video controls preload="none" playsinline aria-label="The science gap. On-screen text with instrumental music." data-src="./the-science-gap.mp4" data-portrait="./the-science-gap-vertical.mp4"></video>
+  <div id="film-error" hidden role="alert"><p>The film couldn’t load. You can retry or read the transcript.</p><button id="retry" class="primary">Try again</button></div>
+  <div class="film-info"><a href="#transcript" data-method>Read transcript</a><a id="save-film" href="./the-science-gap.mp4" download>Download MP4 <svg class="icon south"><use href="#go"/></svg></a></div>
+</dialog>
+<script>"use strict";
+const snapshot = {"version":"5.0.2","accessed":"2026-12-17","source":"Artificial Analysis","largeOpenMedian":25,"weightPages":{"kimi":"https://huggingface.co/moonshotai/Kimi-K3.1-Pro","ds":"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214","hy4":"https://huggingface.co/tencent/Hy4"},"methodology":"https://artificialanalysis.ai/methodology/intelligence-benchmarking","leaderboard":"https://artificialanalysis.ai/leaderboards/models","example":"https://artificialanalysis.ai/evaluations/terminal-bench-science","categories":["Knowledge work","Coding","Science","General"],"tests":[["AA-Briefcase v1.1",15,0,"Elo"],["AutomationBench-AA",5,0],["GDP.pdf",5,0],["FrontierCode-AA 2.0",15,1],["Terminal-Bench 4.1",10,1],["Terminal-Bench-Science 0.1",15,2],["CritPt v2 (hard subset)",10,2],["AA-Omniscience v1.1 · accuracy",10,3],["AA-Omniscience v1.1 · non-hallucination",5,3],["HLE-Diamond",10,3]],"models":[{"id":"kimi","name":"Kimi K3.1 Pro","effort":"","group":"open","index":47,"scores":[1664,73.3,31.4,25.5,68.2,34.3,49.5,48.93,62.66,37.3],"url":"https://artificialanalysis.ai/models/kimi-k3-1-pro"},{"id":"ds","name":"DeepSeek V4.1 Flash 1214","effort":"Max","group":"open","index":41,"scores":[1636,73.4,22.8,28.4,53,30.5,42,38.77,35.82,33.1],"url":"https://artificialanalysis.ai/models/deepseek-v4-1-flash"},{"id":"hy4","name":"Tencent Hy4","effort":"","group":"open","index":35,"scores":[1443,65.6,21.6,31.2,37.9,12.9,39,49.97,10.93,32.7],"url":"https://artificialanalysis.ai/models/tencent-hy4"},{"id":"claude","name":"Claude Fable 5.2","effort":"Max, Default Fallback","group":"proprietary","index":65,"scores":[1776,76.4,24.2,48.8,61.6,73.3,76.5,79.13,40.73,80.2],"url":"https://artificialanalysis.ai/models/claude-fable-5-2"},{"id":"gpt","name":"GPT-6.3 Astra","effort":"Persistent","group":"proprietary","index":63,"scores":[1736,74.8,32,48.1,63.6,79,71.5,66.23,33.66,74.6],"url":"https://artificialanalysis.ai/models/gpt-6-3-astra"},{"id":"neon","name":"Gemini 4 Neon","effort":"Xhigh","group":"proprietary","index":62,"scores":[1691,79.3,28,44.4,65.2,70,60.5,60.47,85.58,71.3],"url":"https://artificialanalysis.ai/models/gemini-4-neon"},{"id":"ling","name":"Ling 3.2 Flash","effort":"","group":"reference","index":33,"scores":[1533,64.4,24.8,17.4,35.4,19,31.5,31.8,65.35,18.5],"url":"https://artificialanalysis.ai/models/ling-3-2-flash"},{"id":"mistral","name":"Mistral 5 Flash","effort":"Max","group":"reference","index":40,"scores":[1675,71.4,27,24.9,44.4,22.9,53.5,36.73,54.9,32.7],"url":"https://artificialanalysis.ai/models/mistral-5-0-flash"}]};
+// Values in the source snapshot are percentages except for AA-Briefcase (Elo).
+// Keep full precision until display. No step redistributes the reconciliation residual.
+function study(snapshot) {
+  const sum = numbers => numbers.reduce((a, b) => a + b, 0)
+  const mean = values => sum(values) / values.length
+  const units = snapshot.tests.map(([name, weight, group, scale], index) => ({
+    name, weight, group, index, scale: scale || '%'
+  }))
+  const models = snapshot.models.map(model => ({
+    ...model,
+    normalized: model.scores.map((x, i) => units[i].scale === 'Elo'
+      ? Math.min(100, Math.max(0, (x - 500) / 20)) : x)
+  }))
+  function select(key) {
+    const all = models.filter(m => m.group === key || m.id === key)
+    if (!all.length) throw new RangeError('Unknown selection')
+    const scores = units.map(t => mean(all.map(m => m.normalized[t.index])))
+    const weighted = units.map(t => scores[t.index] * t.weight / 100)
+    return {
+      key, models: all,
+      name: all.length === 1 ? all[0].name : key === 'open' ? 'Chinese open weights' : 'Proprietary models',
+      published: mean(all.map(m => m.index)),
+      scores, weighted, total: sum(weighted)
+    }
+  }
+  function compare(a = 'open', b = 'proprietary') {
+    const left = select(a), right = select(b)
+    const gap = right.total - left.total
+    const rows = units.map(t => {
+      const i = t.index
+      const points = right.weighted[i] - left.weighted[i]
+      return {...t, left: left.scores[i], right: right.scores[i], points, share: points / gap}
+    })
+    const categories = snapshot.categories.map((name, index) => {
+      const parts = rows.filter(item => item.group === index)
+      const points = sum(parts.map(p => p.points))
+      return {name, index, parts, points, share: points / gap}
+    }).sort((x, y) => y.points - x.points)
+    const tests = rows.filter(t=>t.index!==8).map(t=>{
+      if(t.index!==7) return {...t,components:[t.index]}
+      const points=t.points+rows[8].points
+      return {name:'AA-Omniscience v1.1',index:7,weight:15,group:t.group,components:[7,8],points,share:points/gap}
+    }).sort((a,b)=>b.points-a.points)
+    return {left, right, gap, rows, tests, categories, largest:tests[0], publishedGap: right.published - left.published}
+  }
+  // Redistribute the unused science weight in proportion to the original
+  // weights of the remaining seven evaluations, keeping the total at 100.
+  function scenario(scienceWeight=0, a='open', b='proprietary') {
+    if (!Number.isFinite(scienceWeight) || scienceWeight<0 || scienceWeight>25)
+      throw new RangeError('Science weight must be between 0 and 25')
+    const adjusted = key => {
+      const original=select(key)
+      const science=sum(original.weighted.filter((_,i)=>units[i].group===2))
+      const rest=original.total-science
+      const score=scienceWeight===25?original.total:
+        science*scienceWeight/25+rest*(100-scienceWeight)/75
+      return {key, name:original.name, original:original.total, science, rest, score, difference:score-original.total}
+    }
+    const left=adjusted(a), right=adjusted(b)
+    const gap=right.score-left.score, oldGap=right.original-left.original
+    return {scienceWeight,left,right,gap,oldGap,narrowing:oldGap-gap,fraction:1-gap/oldGap,
+      models:[...select(a).models,...select(b).models].map(m=>adjusted(m.id))}
+  }
+  return {models, units, select, compare, scenario}
+}
+;
+const { compare, scenario } = study(snapshot)
+const $ = selector => document.querySelector(selector)
+const $$ = selector => [...document.querySelectorAll(selector)]
+const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+const icon = id=>'<svg class="icon" aria-hidden="true"><use href="#'+id+'"/></svg>'
+const signed = x => (x < 0 ? '−' : x > 0 ? '+' : '') + Math.abs(x).toFixed(2)
+const pct = x => (100*x).toFixed(1)+'%'
+const names = ['AA-Briefcase','AutomationBench-AA','GDP.pdf','FrontierCode-AA','Terminal-Bench 4.1','Terminal-Bench-Science','CritPt v2 · hard','Omniscience · accuracy','Omniscience · non-hallucination','HLE-Diamond']
+const definitions = [
+  'Produce documents and analyses for simulated work projects. The displayed Elo ratings are converted to a 0–100 score.',
+  'Carry out multistep workflows across business software without breaking the stated rules.',
+  'Answer questions using evidence buried in long professional documents.',
+  'Make a change to an existing codebase that passes its tests and satisfies a detailed review.',
+  'Use a command line to complete practical computing tasks. Automated tests verify the result.',
+  'Use a terminal to finish scientific workflows across five fields. Passing requires every check for a task to succeed.',
+  'Solve 40 challenging physics problems with access to code execution.',
+  'Answer factual questions across a range of topics. This component measures the share of correct answers.',
+  'This component rewards avoiding hallucinations. It is calculated as one minus the hallucination rate.',
+  'Answer 1,000 challenging questions split evenly between reasoning and knowledge.'
+]
+
+function initCharts() {
+  if (!('IntersectionObserver' in window) || reduced.matches) return
+  const observer = new IntersectionObserver(entries => {
+    for (const e of entries) if(e.isIntersecting) {
+      e.target.classList.remove('waiting')
+      observer.unobserve(e.target)
+    }
+  }, {threshold: .06})
+  document.documentElement.classList.add('js')
+  for (const figure of $$('.lineup,.rates,.terminal')) {
+    figure.classList.add('waiting')
+    observer.observe(figure)
+  }
+}
+
+function initGlobe(){
+  const globe = $('.globe')
+  const links = $$('[data-slice]')
+  function highlight(index){
+    globe.classList.toggle('isolated', index!=null)
+    for (const img of globe.children) img.classList.toggle('lit',img.dataset.layer===index)
+  }
+  for(const a of links) {
+    a.addEventListener('pointerenter',()=>highlight(a.dataset.slice))
+    a.addEventListener('pointerleave',()=>highlight(null))
+    a.addEventListener('focus',()=>highlight(a.dataset.slice))
+    a.addEventListener('blur',()=>highlight(null))
+    a.addEventListener('click',()=>highlight(null))
+  }
+  const indexAt = e => {
+    const rect = globe.getBoundingClientRect()
+    const x=(e.clientX-rect.x)/rect.width, y=(e.clientY-rect.y)/rect.height
+    if(Math.hypot((x-.5)/.41,(y-.5)/.46)>1) return -1
+    return y<.393?0:y<.605?1:y<.8?2:3
+  }
+  const figure=$('.strata')
+  figure.addEventListener('pointermove',e=>{
+    if(e.target!==figure || e.pointerType==='touch') return
+    const idx=indexAt(e)
+    figure.style.cursor=idx<0?'':'pointer'
+    highlight(links[idx]?.dataset.slice)
+  })
+  figure.addEventListener('pointerleave',()=>highlight(null))
+  figure.addEventListener('click',e=>{
+    if(e.target===figure)links[indexAt(e)]?.click()
+  })
+}
+
+function initExplorer() {
+  const open=$('#open-model'), closed=$('#closed-model'), chart=$('#chart')
+  const tabs=$$('[data-area]')
+  let area='all'
+  function restore(){
+    const params=new URLSearchParams(location.search)
+    const setSafe=(field,key)=>{
+      field.value=[...field.options].some(o=>o.value===key)?key:field.options[0].value
+    }
+    setSafe(open,params.get('open'))
+    setSafe(closed,params.get('peer'))
+    area=tabs.some(t=>t.dataset.area===params.get('area')) ? params.get('area') : 'all'
+    render(false)
+  }
+  function remember() {
+    const url=new URL(location.href)
+    for (const [name,v,def] of [['open',open.value,'open'],['peer',closed.value,'proprietary'],['area',area,'all']]) {
+      if (def===v) url.searchParams.delete(name)
+      else url.searchParams.set(name,v)
+    }
+    // A local file URL in some browsers forbids query changes.
+    try { history.replaceState(null,'',url) } catch {}
+  }
+  function render(save=true) {
+    if(save) remember()
+    const d=compare(open.value,closed.value)
+    const focus=d.categories.find(t=>String(t.index)===area)
+    const rows=(focus ? [...focus.parts] : [...d.rows]).sort((a,b)=>b.points-a.points)
+    const current = focus || d.categories[0]
+    const leader=d.tests.find(t=>!focus||t.group===focus.index)
+    const leadName=leader.components.length>1?'AA-Omniscience (both parts)':names[leader.index]
+    const lo=Math.min(0,...d.rows.map(t=>t.points)), hi=Math.max(...d.rows.map(t=>t.points))
+    const scale=x=>100*x/(hi-lo)
+    const points=(n)=>n.toFixed(2).replace('-','−')
+    const metric=(title,value,note,color='')=>'<div><span>'+title+'</span><strong class="'+color+'">'+value+'</strong><small>'+note+'</small></div>'
+    const sign=current.points<0?'Open lead':'Gap'
+    $('#result').innerHTML =
+      metric('Reconstructed gap',points(d.gap)+' pts',points(d.left.total)+' open vs. '+points(d.right.total)+' proprietary')+
+      metric(focus?current.name:'Largest area',focus?points(current.points)+' pts':current.name,
+        focus ? sign+' · '+pct(Math.abs(current.share))+' of total' : points(current.points)+' pts · '+pct(current.share)+' of total','heat')+
+      metric(focus?'Largest test gap here':'Largest test gap',signed(leader.points)+' pts',leadName)
+    for(const t of tabs) {
+      t.setAttribute('aria-pressed',t.dataset.area===area)
+      const cat=d.categories.find(c=>String(c.index)===t.dataset.area)
+      if(cat) {
+        t.style.setProperty('--length',100*cat.points/d.categories[0].points+'%')
+        t.innerHTML='<span>'+cat.name+'</span><span>'+points(cat.points)+' pts</span>'
+        t.classList.toggle('top-area',cat===d.categories[0])
+      }
+    }
+    const header='<div class="chart-head"><span>Component</span><span class="weight">Weight</span><span>Open</span><span><span class="long">Proprietary</span><span class="short">Prop.</span></span><span class="graph">Contribution</span><span>Points</span></div>'
+    const body=rows.map(t=>{
+      const x=scale(Math.min(0,t.points)-lo), width=scale(Math.abs(t.points))
+      const hint = t.scale==='Elo'?' on a 0–100 scale':'%'
+      const formula='('+t.right.toFixed(2)+' − '+t.left.toFixed(2)+') × '+t.weight+'% ≈ '+signed(t.points)+' points'
+      const desc = t.name+', weight '+t.weight+'%, open '+t.left.toFixed(2)+hint+', proprietary '+t.right.toFixed(2)+hint+', difference '+signed(t.points)+' points'
+      return `<details data-test="${t.index}"><summary class="entry${leader.components.includes(t.index)?' lead':''}" aria-label="${desc}">
+        <span>${icon('plus')}${names[t.index]}</span><span class="weight">${t.weight}%</span>
+        <span>${t.left.toFixed(1)}${t.scale==='Elo'?'':'%'}</span><span>${t.right.toFixed(1)}${t.scale==='Elo'?'':'%'}</span>
+        <span class="barline" aria-hidden="true"><i class="${t.points<0?'negative':''}" style="left:${x}%;width:${width}%"></i></span><b>${signed(t.points)}</b>
+        </summary><div class="rowdetail"><p><strong>${t.name}</strong> · ${snapshot.categories[t.group]}. ${definitions[t.index]}</p>
+        <small>${formula}</small></div></details>`
+    }).join('')
+    chart.style.setProperty('--origin',scale(-lo)+'%')
+    chart.innerHTML=header+body
+  }
+  for(const el of [open,closed])el.addEventListener('change',()=>render())
+  for(const t of tabs)t.addEventListener('click',()=>{
+    area=area===t.dataset.area?'all':t.dataset.area
+    render()
+  })
+  function preset(key) {
+    const [a,b,c]=key.split(',')
+    open.value=a;closed.value=b;area=c
+    render()
+  }
+  $('#reset').addEventListener('click',()=>preset('open,proprietary,all'))
+  for(const link of $$('[data-preset]')){
+    link.addEventListener('click',event=>{
+      if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return
+      event.preventDefault()
+      const target=$('#inputs')
+      if(location.hash!=='#inputs') location.hash='inputs'
+      preset(link.dataset.preset)
+      target.focus({preventScroll:true})
+      target.scrollIntoView()
+    })
+  }
+  addEventListener('popstate',()=>setTimeout(restore,0))
+  restore()
+}
+
+function initScenario() {
+  const input=$('#science-weight'), table=$('#model-shifts')
+  const position=x=>((x-30)/40*100).toFixed(6)+'%'
+  const initial=scenario(0)
+  // Keep model positions fixed so the score movements are easy to follow.
+  table.innerHTML=initial.models.map((m,i)=>`<div class="shift ${i<3?'warm':'cool'}" data-id="${m.key}">
+    <span class="model-label">${m.name}</span>
+    <span class="dumbbell" aria-hidden="true" style="--from:${position(m.original)}">
+      <span class="path"></span><i class="from"></i><i class="to"></i>
+    </span>
+    <span class="was"><span class="sr">Original score </span>${m.original.toFixed(2)}</span>
+    <strong class="now"></strong><span class="delta"></span>
+  </div>`).join('')
+  const rows=[...table.children]
+  function display(){
+    const weight=input.valueAsNumber
+    const result=scenario(weight)
+    const remaining=(100-weight)/3
+    input.style.setProperty('--progress',weight*4+'%')
+    input.setAttribute('aria-valuetext',weight+'% for science, '+Number(remaining.toFixed(2))+'% for each other area')
+    $('#weight-value').value=weight+'%'
+    $('#legend-weight').textContent=weight===0?'No science':weight+'% science'
+    for(const b of $$('[data-weight]'))b.setAttribute('aria-pressed',Number(b.dataset.weight)===weight)
+    for(const [i,m] of result.models.entries()){
+      const row=rows[i]
+      row.style.setProperty('--to',position(m.score))
+      row.querySelector('.now').innerHTML='<span class="sr">Adjusted score </span>'+m.score.toFixed(2)
+      row.querySelector('.delta').innerHTML='<span class="sr">Change </span>'+signed(m.difference)
+    }
+    const get=id=>result.models.find(m=>m.key===id)
+    const diff=get('neon').score-get('gpt').score
+    $('.rank-shift').textContent=(diff>0?'Gemini 4 Neon':'GPT-6.3 Astra')+' ranks second, '+Math.abs(diff).toFixed(2)+' points ahead of '+(diff>0?'GPT-6.3 Astra':'Gemini 4 Neon')+'.'
+    const compareText=weight===25?'Original weights':Math.abs(result.narrowing).toFixed(2)+' pts closer'
+    $('.gap-live').innerHTML=`<div class="gap-means"><span><i class="dot"></i>Open <b>${result.left.score.toFixed(2)}</b></span><span><i class="diamond"></i>Proprietary <b>${result.right.score.toFixed(2)}</b></span></div>
+      <div class="gap-amount"><span>Gap <strong>${result.gap.toFixed(2)}</strong> pts</span><span>${compareText}</span></div>`
+  }
+  for(const b of $$('[data-weight]'))b.addEventListener('click',()=>{
+    input.value=b.dataset.weight
+    display()
+  })
+  input.addEventListener('input',display)
+  display()
+}
+
+function initOrbit() {
+  const canvas=$('#skyplot')
+  const steps=$$('[data-step]')
+  const explain=[$('#scene-copy').textContent,
+    'The model has to separate sightings of the target from unrelated objects. The highlighted observations fit the same path.',
+    'The matching observations constrain the orbit. The model must report the asteroid’s position and velocity at the first observation.']
+  let seed=13, stage=0
+  const rand=()=> (seed=seed*16807%2147483647)/2147483647
+  const orbitPoint=t=>{
+    const u=215*Math.cos(t),v=91*Math.sin(t)
+    return [270+u*.9063078+v*.4226183,170-u*.4226183+v*.9063078]
+  }
+  const streak=(x,y,r,color,op)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${color}" opacity="${op}"/>`
+  const star=()=>streak(rand()*540,rand()*340,rand()**4*1.0+.28,'#d6e9ff',rand()*.7+.2)
+  const stars=Array.from({length:560},star).join('')
+  const detections=Array.from({length:24},()=>streak(35+rand()*470,50+rand()*230,2+rand()*1.7,'#bed6ff',.77)).join('')
+  const seq=[3.91,4.18,4.44,4.7,4.98,5.28,5.57,5.95,6.29]
+  const marks=seq.map((a,i)=>{
+    const [x,y]=orbitPoint(a)
+    return `<g transform="translate(${x} ${y})" class="obs ${i?'':'anchor'}" style="--i:${i}">
+      <circle r="11" fill="url(#flare)" class="matched"/><circle r="3.3" fill="currentColor"/>
+      ${i?'':'<path d="M-16 -6v-9h9m14 0h9v9m0 12v9h-9m-14 0h-9v-9" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="0" y="37" font-size="12" fill="#ffc18c" text-anchor="middle">01</text>'}</g>`
+  }).join('')
+  canvas.innerHTML=`<defs>
+    <radialGradient id="flare"><stop stop-color="#ff964a" stop-opacity=".88"/><stop offset="1" stop-color="#f78936" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse"><path fill="none" stroke="#9dbeec" stroke-width=".5" d="M0 45V0H45" opacity=".21"/></pattern>
+    <radialGradient id="shade" cx=".36" cy=".28" r=".68"><stop stop-color="#b4dcff"/><stop offset=".53" stop-color="#4f78a1"/><stop offset=".86" stop-color="#152e48"/><stop offset="1" stop-color="#080f1d"/></radialGradient>
+    <marker id="vector" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ffac70"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grid)"/>${stars}
+  <g id="others">${detections}</g>
+  <g id="path"><ellipse transform="rotate(-25 270 170)" cx="270" cy="170" rx="215" ry="91" stroke="#ffae75" fill="none" stroke-width="1.5" pathLength="1" stroke-dasharray="1"/>
+    <path d="M${orbitPoint(seq[0]).join(' ')}l65 -65" fill="none" stroke="#ffae75" stroke-width="1.6" marker-end="url(#vector)"/>
+    <circle cx="270" cy="170" r="19" fill="url(#shade)"/><ellipse cx="270" cy="170" rx="29" ry="29" fill="none" stroke="#a6d1ff" stroke-width=".6" opacity=".54"/></g>${marks}`
+  function setStep(i) {
+    stage=i
+    canvas.dataset.stage=i
+    $('#scene-copy').textContent=explain[i]
+    for(const b of steps)b.setAttribute('aria-pressed',Number(b.dataset.step)===i)
+    $('#next').setAttribute('aria-label',i===2?'Restart illustration':'Next illustration step')
+  }
+  steps.forEach((b,i)=>b.addEventListener('click',()=>setStep(i)))
+  $('#next').addEventListener('click',()=>setStep((stage+1)%3))
+  setStep(0)
+}
+
+function initFilm() {
+  const dialog=$('dialog'), video=$('video')
+  // A browser may ignore download on a local MP4 and replace the whole story.
+  // For a direct-open review, keep the current page and open the file separately.
+  if(location.protocol==='file:'){
+    $('#save-film').firstChild.nodeValue='Open MP4 '
+    $('#transcript summary').firstChild.nodeValue='Film transcript and files '
+    for(const a of $$('.video-files a,#save-film')){
+      a.removeAttribute('download')
+      a.target='_blank'
+      a.rel='noopener'
+      a.querySelector('svg').setAttribute('class','icon ext')
+      a.addEventListener('click',()=>video.pause())
+    }
+  }
+  const showError=()=>{if(dialog.open)$('#film-error').hidden=false}
+  const failed=()=>{
+    if(!dialog.open) return
+    if(video.getAttribute('src')===video.dataset.portrait) {
+      video.src=video.dataset.src
+      dialog.classList.remove('portrait')
+      $('#save-film').href=video.dataset.src
+      video.play().catch(err=>{if(err.name!=='AbortError')showError()})
+    } else showError()
+  }
+  video.addEventListener('error',failed)
+  video.addEventListener('playing',()=>{$('#film-error').hidden=true})
+  function playFilm() {
+    const tall=matchMedia('(orientation:portrait)').matches
+    const url=tall?video.dataset.portrait:video.dataset.src
+    dialog.classList.toggle('portrait',tall)
+    $('#save-film').href=url
+    $('#film-error').hidden=true
+    if(!dialog.open)dialog.showModal()
+    if(video.getAttribute('src')!==url || video.error)video.src=url
+    video.currentTime=0
+    video.play().catch(err=>{
+      // A failed portrait play may reject after the landscape fallback has started.
+      if(video.getAttribute('src')!==url || video.error)return
+      if(!['AbortError','NotAllowedError','NotSupportedError'].includes(err.name))failed()
+    })
+  }
+  for(const b of $$('[data-play],#retry'))b.addEventListener('click',playFilm)
+  $('#close').addEventListener('click',()=>dialog.close())
+  dialog.addEventListener('close',()=>video.pause())
+  dialog.addEventListener('click',e=>{
+    if(e.target!==dialog)return
+    const b=dialog.getBoundingClientRect()
+    if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()
+  })
+  for(const a of $$('[data-method]'))a.addEventListener('click',()=>{
+    if(dialog.open)dialog.close()
+    $(a.hash).open=true
+  })
+  const onHash=()=>{
+    const dest=document.getElementById(location.hash.slice(1))
+    if(dest?.matches('.method details'))dest.open=true
+  }
+  addEventListener('hashchange',onHash)
+  onHash()
+}
+
+initCharts()
+initExplorer()
+initGlobe()
+initScenario()
+initOrbit()
+initFilm()
+</script>
+</body>
+</html>

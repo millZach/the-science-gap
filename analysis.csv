@@ -1,0 +1,11 @@
+﻿Area,Measure,Weight (%),Open mean (0-100),Proprietary mean (0-100),Difference (index points),Source,Index,Accessed
+Knowledge work,AA-Briefcase v1.1 (normalized),15,54.050000,61.716667,1.150000,Artificial Analysis,5.0.2,2026-12-17
+Knowledge work,AutomationBench-AA,5,70.766667,76.833333,0.303333,Artificial Analysis,5.0.2,2026-12-17
+Knowledge work,GDP.pdf,5,25.266667,28.066667,0.140000,Artificial Analysis,5.0.2,2026-12-17
+Coding,FrontierCode-AA 2.0,15,28.366667,47.100000,2.810000,Artificial Analysis,5.0.2,2026-12-17
+Coding,Terminal-Bench 4.1,10,53.033333,63.466667,1.043333,Artificial Analysis,5.0.2,2026-12-17
+Science,Terminal-Bench-Science 0.1,15,25.900000,74.100000,7.230000,Artificial Analysis,5.0.2,2026-12-17
+Science,CritPt v2 (hard subset),10,43.500000,69.500000,2.600000,Artificial Analysis,5.0.2,2026-12-17
+General,AA-Omniscience v1.1 · accuracy,10,45.890000,68.610000,2.272000,Artificial Analysis,5.0.2,2026-12-17
+General,AA-Omniscience v1.1 · non-hallucination,5,36.470000,53.323333,0.842667,Artificial Analysis,5.0.2,2026-12-17
+General,HLE-Diamond,10,34.366667,75.366667,4.100000,Artificial Analysis,5.0.2,2026-12-17
